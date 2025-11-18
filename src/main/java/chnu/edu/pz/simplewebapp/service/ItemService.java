@@ -34,10 +34,10 @@ public class ItemService {
             )
     );
 
-  //  @PostConstruct
-//    void init(){
-//        itemRepository.saveAll(items);
-//    }
+    @PostConstruct
+    void init(){
+        itemRepository.saveAll(items);
+    }
 
 
 
